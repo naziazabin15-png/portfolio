@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nazia Zabin Suprobhat Nijhum - Portfolio</title>
+  <style>
+/* === Global Styles === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+/* === Hero Section === */
+.hero {
+  background: linear-gradient(to right, #4e54c8, #8f94fb);
+  color: white;
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.hero-content {
+  max-width: 700px;
+  margin: auto;
+}
+
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  margin-bottom: 1rem;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero h3 {
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: #4e54c8;
+  padding: 0.75rem 1.5rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s, color 0.3s;
+}
+
+.btn:hover {
+  background: #333;
+  color: white;
+}
+
+/* === Section Styling === */
+.section {
+  padding: 4rem 2rem;
+  max-width: 900px;
+  margin: auto;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #4e54c8;
+}
+
+/* === About === */
+#about p {
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.1rem;
+}
+
+/* === Timeline (Education) === */
+.timeline {
+  list-style: none;
+  padding-left: 1rem;
+}
+
+.timeline li {
+  margin-bottom: 1rem;
+  padding-left: 1rem;
+  border-left: 3px solid #4e54c8;
+}
+
+/* === Experience === */
+.experience {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.experience h3 {
+  color: #4e54c8;
+}
+
+/* === Projects === */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-card h3 {
+  margin-bottom: 0.5rem;
+  color: #4e54c8;
+}
+
+/* === Skills === */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.skills-list li {
+  background: #4e54c8;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/* === Contact === */
+.contact p {
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.contact a {
+  color: #4e54c8;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* === Footer === */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #333;
+  color: white;
+  font-size: 0.9rem;
+}
+</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Hero / Header -->
+  <header class="hero">
+    <div class="hero-content">
+      <img src="rsz_img_4986.jpg" alt="Profile Photo" class="profile-pic">
+      <h1>Nazia Zabin Suprobhat Nijhum</h1>
+      <h3>Business Graduate</h3>
+      <p>Aspiring professional skilled in Finance & Banking, strategic decision making, and data analysis.</p>
+      <a href="#contact" class="btn">Contact Me</a>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>I am a motivated Business graduate with hands-on experience in finance, data analysis, marketing.</p>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section">
+    <h2>Education</h2>
+    <ul class="timeline">
+      <li><strong>BUET, Dhaka</strong> – PGD in Business IT (2025 – Present)</li>
+      <li><strong>Shahjalal University of Science and Technology, Sylhet</strong> – MBA (2019 – 2020) | CGPA: 3.34/4.0</li>
+      <li><strong>Shahjalal University of Science and Technology, Sylhet</strong> – BBA (2016 – 2019) | CGPA: 3.39/4.0</li>
+      <li><strong>Birshreshtha Munshi Abdur Rouf Public College, Dhaka</strong> – HSC | GPA: 5.00/5.00</li>
+      <li><strong> Millat High School, Old Dhaka</strong> – SSC | GPA: 5.00/5.00</li>
+    </ul>
+  </section>
+
+  <!-- Work Experience -->
+  <section id="experience" class="section">
+    <h2>Work Experience</h2>
+    <div class="experience">
+      <h3>Assistant Teacher</h3>
+      <p>15 No. Singherakathi Government Primary School</p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Library Management System</h3>
+        <p>Manage book inventory, borrowing, and returns efficiently.</p>
+      </div>
+      <div class="project-card">
+        <h3>Travel & Tourism System</h3>
+        <p>Platform for managing travel bookings and invoices.</p>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>EViews, STATA, SPSS</li>
+      <li>HTML, CSS, JavaScript</li>
+      <li>MS Excel, PowerPoint, Word</li>
+      <li>Data Analysis</li>
+    </ul>
+  </section>
+
+  <!-- Languages -->
+  <section id="languages" class="section">
+    <h2>Languages</h2>
+    <p>Bangla (Native), English (Fluent)</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section contact">
+    <h2>Contact</h2>
+    <p>📍 Bangshal, Old Dhaka, Bangladesh</p>
+    <p>📧 <a href="mailto:naziazabin15@gmail.com">naziazabin15@gmail.com</a></p>
+    <p>📱 +880 1708016577</p>
+    <p>🔗 <a href="https://github.com/naziazabin15-png" target="_blank">GitHub Profile</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Nazia Zabin Suprobhat Nijhum | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Animate sections on scroll
+    const sections = document.querySelectorAll('.section');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+    sections.forEach(section => observer.observe(section));
+  </script>
+</body>
+</html>
